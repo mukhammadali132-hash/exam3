@@ -1,0 +1,136 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    background:#f5f5f5;
+    padding:20px;
+}
+
+.header-select-div{
+    background:#f3dddd;
+    border:2px solid #d7a8a8;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.header-select{
+    padding:5px;
+}
+
+.menu-column{
+    display:flex;
+    gap:20px;
+}
+
+.menu{
+    width:18%;
+    background:#ececcf;
+    border:2px solid #c9c98f;
+    padding:20px;
+}
+
+.menu ul{
+    margin-bottom:20px;
+    margin-left:20px;
+    list-style: none;
+    font-size: 20px;
+}
+
+.cards{
+    width:57%;
+    background:#e4f0df;
+    border:2px solid #8ac48a;
+    padding:20px;
+}
+
+.how-to-use{
+    margin-bottom:30px;
+}
+
+.how-to-use hr{
+    margin:20px 0;
+}
+
+.card{
+    display:flex;
+    gap:20px;
+    margin-bottom:30px;
+}
+
+.card img{
+    width:170px;
+    height:170px;
+    object-fit:cover;
+}
+
+.card a{
+    color:blue;
+}
+
+.tittles{
+    width:25%;
+    background:#dff2f7;
+    border:2px solid #89bfd0;
+    padding:20px;
+}
+
+.tittle{
+    margin-bottom:40px;
+}
+
+.tittle a{
+    color:rgb(192, 29, 29);
+}
+
+.foot{
+    margin-top:20px;
+    background:#e8e3f6;
+    border:2px solid #8c82c7;
+    padding:30px;
+}
+
+@media screen and (max-width:1000px){
+
+    .menu-column{
+        flex-direction:column;
+    }
+
+    .menu,  .cards, .tittles{
+        width:100%;
+    }
+
+    .card{
+        flex-direction:column;
+    }
+
+    .header-select{
+        width: 20%;
+    }
+}
+
+@media screen and (max-width:567px){
+
+    .menu-column{
+        flex-direction:column;
+    }
+
+    .menu,  .cards, .tittles{
+        width:100%;
+    }
+
+    .card{
+        flex-direction:column;
+    }
+
+    .header-select{
+        width: 35%;
+    }
+}
+
